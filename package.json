@@ -8,7 +8,7 @@
   "private": false,
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",
-    "bootstrap": "^5.3.8",
+    "bootstrap": "^5.3.9",
     "bravura": "https://github.com/steinbergmedia/bravura#bravura-1.482",
     "choices.js": "^11.2.1",
     "sass": "^1.108.2",
